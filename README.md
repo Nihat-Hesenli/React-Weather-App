@@ -1,16 +1,81 @@
-# React + Vite
+🌤️ WeatherApp
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean and modern React-based Weather Application that allows users to search any city and instantly receive real-time weather information.
+Built with React + Vite, using the OpenWeather API.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔍 Search weather by city name
 
-## React Compiler
+🌡️ Live temperature, humidity, wind speed
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+⛅ Dynamic weather icons based on conditions
 
-## Expanding the ESLint configuration
+📍 Loads default city (Istanbul) on startup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+⚡ Fast performance with React Hooks (useState, useEffect, useRef)
+
+🎨 Clean and responsive UI
+
+🛠️ Tech Stack
+
+React.js (Vite)
+
+JavaScript (ES6+)
+
+OpenWeather API
+
+CSS3
+
+📦 Installation & Setup
+
+Follow the steps to run the project locally:
+
+# Clone the project
+git clone https://github.com/Nihat-Hesenli/React-Weather-App.git
+
+# Go into the directory
+cd React-Weather-App
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+
+🔑 Environment Variables (API Key Setup)
+
+Create a .env file in the root of your project:
+
+VITE_APP_ID=your_openweather_api_key
+
+
+You can get your API key for free here:
+https://home.openweathermap.org/api_keys
+
+📁 Project Structure
+src/
+│── components/
+│     └── Weather/
+│          ├── Weather.jsx
+│          └── Weather.css
+│
+│── assets/
+│── App.jsx
+│── main.jsx
+
+📌 How It Works
+
+Weather data is fetched from OpenWeather API using fetch().
+
+useRef() stores the user input.
+
+When user searches a city:
+
+API request is sent
+
+Response is saved in state
+
+Proper icon is matched using weather icon codes
+
+Shows an alert if the city is not found or input is empty.
